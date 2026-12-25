@@ -19,6 +19,10 @@ os gráficos são desenhados em código (canvas) e o som é sintetizado com WebA
   **ponto salvo** para trazê-lo de volta. Sozinho, mais um dano custa uma vida.
 * 100 frutas valem uma vida extra. Cada fase tem **3 bolotas douradas** escondidas.
 
+## Baixar o APK
+O APK pronto está em [`apk/TucoPipa.apk`](apk/TucoPipa.apk). Copie para o celular e instale
+(ative "instalar apps desconhecidos"). Requer Android 5.0 ou superior.
+
 ## Compilar o APK
 O GitHub Actions (`.github/workflows/build-apk.yml`) compila o APK a cada push. Baixe-o
 na aba **Actions → Build APK → Artifacts**.
